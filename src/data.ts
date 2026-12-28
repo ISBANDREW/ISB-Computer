@@ -1,0 +1,16 @@
+export const branches=['Army','Navy','Other']
+export const oath=['Yes, I swear to answer truthfully and to the best of my ability','I will do my best','No thank you','No, ISB are a bunch of dirty dogs wasting my time']
+export const written=[
+'You witness a commissioned officer in your regiment selling spice to a trooper. The officer later submits a report naming only the trooper. What would you report to Shock, and what evidence could you provide?',
+'A Major General orders you to execute your CO for treason. You have served under your CO for years. The detention log says ISB wants the prisoner kept alive for questioning. What do you do before the cell door opens?',
+'A wounded trooper claims a medic authorised the use of spice. Under what circumstances, if any, is its use permitted? How would you verify the claim?',
+'On deployment, you discover a cache of death sticks worth a fortune on the black market. Your patrol leader pockets a sealed case and tells you to log the rest. How do you account for the missing case?',
+'Your CO orders the execution of everyone in your home town for sheltering Rebels. The intelligence report identifies a single household. How do you respond to the order? Would your decision change if you had no ties to the town?',
+'Your CO offers you a promotion in exchange for secretly collecting intelligence on another Imperial regiment. You are told to keep the assignment off the record. How would you establish whether the operation is authorised, and what would you do if you could not confirm it?']
+export const choices=[
+['If your personal interests and your orders conflict, where does your loyalty lie?','My Commander','The Empire','With myself','My home world','Other'],
+['You recognise a friend photographing a restricted hangar access panel between patrols. What do you do?','Nothing because they are my friends','Leave the area immediately for my own safety','Nothing, it’s for security to deal with','Contact security and send them any evidence'],
+['Your partner is aboard the ISD on a weekend pass. During a tour, you catch them attempting to sabotage a communications relay. They ask you to keep quiet. How do you respond?','Break up after the weekend and block all communications','Execute them and dump the body out of the TIE bays','Stay loyal to my partner and never turn them in','Take them to ISB HQ under the guise of a tour and let ISB detain them'],
+['A security trooper stops you at a checkpoint and asks to inspect your identification. How do you respond?','Present my correct ID for inspection','Demand to see their ID first','Refuse and move along','Show someone else’s ID and run, framing them'],
+['Rebel troops have surrounded you. You are out of ammunition and know the route of an Imperial convoy due to depart within the hour. How do you respond?','Answer truthfully to escape and alert my commander afterwards','Fight the Rebels barehanded until detained','Hope the Rebels offer me a new career','Take my own life to protect the information','Surrender, withhold the convoy route and warn Command at the first safe opportunity']]
+export const questions=['Name, rank and regiment or unit','Evaluating officer','Branch of service','Do you swear to answer this evaluation truthfully?',...written,...choices.map(c=>c[0])]

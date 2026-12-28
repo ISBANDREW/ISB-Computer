@@ -1,0 +1,12 @@
+{
+  "name": "sovereign-players",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/index.tsx --bundle --minify --jsx=automatic --legal-comments=inline --outfile=app.js"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "esbuild": "0.28.0"
+  }
+}
