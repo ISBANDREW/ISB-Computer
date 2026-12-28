@@ -22,3 +22,17 @@ footer span{margin:0;display:inline}
 .discord:hover{background:#404bc0;text-decoration:none}
 @media(max-width:720px){header .sub{display:none}.discord{font-size:14px;gap:7px;padding:7px 11px}footer{display:grid;gap:4px}}
 @media(max-width:360px){.brand{letter-spacing:1px;font-size:14px}.discord{padding:6px 8px}}
+
+
+.transmission{min-height:315px;display:grid;align-content:center;gap:32px}
+.transmission .meta{border-bottom:1px solid #383b42;padding-bottom:16px;gap:10px;flex-wrap:wrap}
+.transmission h2{margin:0 0 20px;text-wrap:balance}
+.transmission p{max-width:48ch;line-height:1.6;margin:12px 0;color:#d6d8dd}
+.transmission p:last-child{color:#b6bac4}
+.uplink{height:6px;background:#393c43;overflow:hidden;margin:24px 0;position:relative}
+.uplink div{height:100%;background:#ff6368;transform-origin:left;animation:transmit 2.3s ease-out forwards}
+.uplink:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 18px,#16181d 18px 21px)}
+.receipt{animation:received .5s ease-out both}
+@keyframes transmit{from{transform:scaleX(.04)}65%{transform:scaleX(.75)}to{transform:scaleX(.95)}}
+@keyframes received{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.uplink div,.receipt{animation:none}.uplink div{width:30%}}
