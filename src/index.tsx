@@ -21,7 +21,7 @@ if(step<13){go(editing?13:step+1);D(false);return}
 B(true);E('');window.scrollTo(0,0)
 const delay=(ms:number)=>new Promise<void>(resolve=>setTimeout(resolve,ms))
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches
-const minimum=delay(reduced?0:2300)
+const minimum=delay(reduced?0:6000)
 const controller=new AbortController()
 const timeout=setTimeout(()=>controller.abort(),35000)
 try{let r=await fetch('https://sovereign-isb.bracedgardenia16.chatgpt.site/submit',{credentials:'omit',signal:controller.signal,method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({answers:a,id})});if(!r.ok||(await r.json()).received!==true)throw Error()
